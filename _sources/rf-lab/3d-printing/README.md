@@ -9,7 +9,7 @@
 | **Hostname**    | `modix.neuro.polymtl.ca` or `http://132.207.184.91`                                                                                                                  |
 | **Credentials** | [NeuroPoly Internal Document: Modix Remote Credentials](https://docs.google.com/document/d/13iNhiBKYZWT9ytsvYeeYV4FJn6Wn00q9Ctka7toMV08/edit#heading=h.125uuajyox5y) |
 
-* [SOP Modix](https://docs.google.com/document/d/1N1sCdYy1kLsIw_NDbPVM3fTg5EPaR50NNuACbf_dI6s/edit?usp=sharing)
+* [How to print on the Modix (step-by-step)](https://docs.google.com/document/d/1N1sCdYy1kLsIw_NDbPVM3fTg5EPaR50NNuACbf_dI6s/edit?usp=sharing)
 * {doc}`octoprint` configuration
 * [Modix adjustments](https://drive.google.com/file/d/1rtaKlBJ2HbZDDPxSDA0-g0miDM7aZjVB/view?usp=sharing)
 
