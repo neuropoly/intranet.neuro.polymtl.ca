@@ -18,11 +18,11 @@ To book the scanner, follow instructions [here](https://unfmontreal.github.io/en
 
 ```{note}
 - Under the `session name` you will need to enter a study suffix that is listed in this [JSON file](https://github.com/UNFmontreal/bids_configs/blob/master/studies.json). Look for the fields that start with `neuropoly`.
-- In the comments of the booking event, indicate:
-  - **dev**: If this is a development scan (debugging/pilot/tests), or
-  - **paid**: If this is a scan that will be used for a publication (conference, article)
 ```
 
+After the scan, you need to fill up the UNF logbook, which is accessible in the UNF calendar event. In the logbook, under "comments", indicate:
+  - **dev**: If this is a development scan (debugging/pilot/tests), or
+  - **paid**: If this is a scan that will be used for a publication (conference, article)
 
 ## Finding participants
 
